@@ -13,6 +13,21 @@ description: Technical articles on Ruby on Rails, performance optimization, secu
     </p>
   </div>
 
+  {% if site.posts.size > 0 %}
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">FROM THIS SITE</span>
+    </div>
+    {% for post in site.posts %}
+    <a class="post" href="{{ post.url | relative_url }}">
+      <span><span class="t">{{ post.title }}</span><br>
+      <span class="d">{{ post.excerpt | strip_html | truncate: 120 }}</span></span>
+      <span class="cat">{{ post.categories | first | upcase }}</span>
+    </a>
+    {% endfor %}
+  </section>
+  {% endif %}
+
   <section>
     <div class="sec-head">
       <span class="eyebrow">RAILS &amp; PERFORMANCE</span>
@@ -53,6 +68,10 @@ description: Technical articles on Ruby on Rails, performance optimization, secu
       <div class="row">
         <span class="k">HASHNODE</span><span class="dots"></span>
         <a class="v" href="{{ site.data.social.hashnode.url }}" target="_blank" rel="noopener">@{{ site.data.social.hashnode.username }}</a>
+      </div>
+      <div class="row">
+        <span class="k">X</span><span class="dots"></span>
+        <a class="v" href="{{ site.data.social.x.url }}" target="_blank" rel="noopener">@{{ site.data.social.x.username }}</a>
       </div>
     </div>
   </section>

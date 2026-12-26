@@ -1,24 +1,26 @@
 ---
 layout: modern
 title: About
-description: Senior Backend Engineer building wallet and payment systems. Specializing in Ruby on Rails, fintech infrastructure, and billing platforms. Rails core contributor.
-og_title: About Saleh Alhaddad | Senior Backend Engineer
+description: Senior Backend Engineer building payment systems, wallets, and billing infrastructure. Ruby on Rails, PostgreSQL, React. Rails contributor.
+og_title: About Saleh Alhaddad | Senior Backend Engineer, Payment Systems
 ---
 
 <div class="wrap">
   <!-- Hero -->
   <div class="hero compact">
     <p class="eyebrow rise">ABOUT ME</p>
-    <h1 class="rise" style="animation-delay:.08s">Senior Backend Engineer | <em>Wallet, Payments &amp; Billing</em></h1>
+    <h1 class="rise" style="animation-delay:.08s">Senior Backend Engineer | <em>Payment &amp; Integration Systems</em></h1>
     <p class="sub rise" style="animation-delay:.16s">
-      Building the backend systems that move real money: wallet infrastructure, payment processing,
-      subscription billing, and the PostgreSQL work that keeps it reliable.
+      Building the backend systems that move real money: wallets, payment flows across multiple
+      providers, B2B payment permissions, subscription billing, and the PostgreSQL work that
+      keeps it reliable.
     </p>
     <div class="chips rise" style="animation-delay:.24s">
-      <span class="chip">WALLET SYSTEMS</span>
-      <span class="chip">PAYMENT INFRASTRUCTURE</span>
-      <span class="chip">POSTGRESQL SPECIALIST</span>
-      <span class="chip">TECHNICAL WRITER</span>
+      <span class="chip">PAYMENT SYSTEMS</span>
+      <span class="chip">RUBY ON RAILS</span>
+      <span class="chip">POSTGRESQL</span>
+      <span class="chip">REACT</span>
+      <span class="chip">AI-NATIVE</span>
     </div>
   </div>
 
@@ -28,18 +30,18 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer
     <div class="oss">
       <div>
         <p>
-          Senior Backend Engineer specializing in Ruby on Rails, wallet systems, payment
-          infrastructure, and billing platforms. Currently building wallet and payment processing
-          systems in a fintech context. Previously owned the full money path: subscriptions, trials,
-          add-ons, invoicing, bank-transfer rails, dunning, and churn recovery, plus the
-          integrations that make it work (Chargebee, HubSpot, NetSuite, ZATCA, Segment).
-          Rails core contributor (PR #51078).
+          Senior Backend Engineer specializing in Ruby on Rails, working on the money path of a
+          B2B SaaS platform in Saudi Arabia: wallets, payment flows across multiple providers,
+          bank transfer rails, B2B payment permissions, subscription billing, and payment recovery.
+          This year the work has extended to the front end too, in React and TypeScript.
+          Rails contributor (PR #51078).
         </p>
         <ul>
-          <li>Build wallet infrastructure and payment processing systems: payment order management, transfer synchronization, real-time reconciliation, and idempotency guards</li>
+          <li>Design and build unified payment flows: order management, wallet operations (hold, confirm, release, refund), multi-provider synchronization, and idempotency guards</li>
+          <li>Design authorization systems: entity-scoped permissions, privilege-escalation prevention, access-aware caching</li>
           <li>Previously built the full billing stack: Chargebee subscription billing, Virtual IBAN bank transfers, failed-payment recovery (dunning), and churn-save funnels</li>
-          <li>PostgreSQL specialist: index optimization, query tuning, partial indexes for soft-deleted models, and cache invalidation strategies</li>
-          <li>Active Rails core contributor and technical writer sharing backend and payment engineering lessons</li>
+          <li>PostgreSQL: index coverage audits, query tuning, partial indexes, and cache invalidation strategies</li>
+          <li>Build the front-end side of the features I ship, in React and TypeScript, so the API and the interface are designed together</li>
         </ul>
       </div>
     </div>
@@ -56,20 +58,43 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer
       <div class="head">
         <div>
           <div class="t">Senior Software Engineer</div>
-          <div class="co">JISR</div>
+          <div class="co">JISR · HR &amp; PAYROLL SAAS · KSA · REMOTE</div>
         </div>
         <time>JAN 2026 – PRESENT</time>
       </div>
+
+      <p class="eyebrow" style="margin-top:22px;margin-bottom:10px">PAYROLL PAYMENT HUB</p>
       <ul>
-        <li>Build wallet infrastructure and payment processing systems: payment order management, wallet inquiries, transfer synchronization, and real-time reconciliation</li>
-        <li>Own payment infrastructure: retry optimization with idempotency implementation, significantly reducing payment failures</li>
-        <li>Design webhook processing systems for payment providers and CRM integrations</li>
-        <li>Conduct code reviews and mentor engineers on payment system best practices</li>
-        <li>Drive PostgreSQL performance: audit and remove duplicate indexes, improving write performance</li>
+        <li>Designed the backend of a unified payroll payment flow across three payment providers (bank direct, Bwatech, Mudad), replacing provider-specific flows with one order model, one status writer, and one sync contract between two Rails services.</li>
+        <li>Made the wallet operations (hold, confirm, release, refund) idempotent, so a repeated request cannot move money twice.</li>
+        <li>Set the rule that an unknown bank outcome is never marked as failed, and that a cancellation is confirmed with the bank before any local change.</li>
+        <li>Designed and built the migration of the bank-direct flow onto the unified order tables, including a backfill of historical orders and salary payments that is re-runnable and self-reconciling, makes no bank calls, and moves no wallet money.</li>
+        <li>Investigated production payment data to find real defects (duplicate payment attempts, false "failed" statuses, returned salaries never reflected) and turned each one into a design rule with a fix.</li>
+        <li>Reviewed pull requests across the backend, the wallet service, and the front end, and aligned Payroll, Product, and Design on status rules, retry, cancellation, and pay-date eligibility.</li>
       </ul>
+
+      <p class="eyebrow" style="margin-top:22px;margin-bottom:10px">B2B PAYMENT CENTER</p>
+      <ul>
+        <li>Designed a permission model with separate permissions to manage bank accounts, view payables, and process payments, split by payment type, where each grant can be limited to specific commercial registrations or bank accounts (IBANs).</li>
+        <li>Built a central authorization layer so every endpoint checks access against the order's actual registration and funding account, including OTP issuance and KYC / bank-account activation.</li>
+        <li>Blocked privilege escalation in the role editor: a user can only grant access they already hold on the same registration or account.</li>
+        <li>Made dashboard totals respect access, with cache keys that vary by the user's access scope.</li>
+        <li>Wrote read-only production queries showing which affected users were actively making payments; Product used the result to plan the migration.</li>
+        <li>Rolled out behind release flags per payment type, with a staged plan in which admins keep access automatically.</li>
+        <li>Added request, service, and validator specs and tested end to end on preview environments.</li>
+      </ul>
+
+      <p class="eyebrow" style="margin-top:22px;margin-bottom:10px">ACROSS THE TEAM</p>
+      <ul>
+        <li>Build the front-end side of the features I ship, in React and TypeScript, so the API and the interface that consumes it are designed together.</li>
+        <li>Stand in for the technical lead when he is away: run the team's meetings, go through release readiness with the team, and review the team's work for what is missing or could be done a better way.</li>
+        <li>Bring my own judgment to the design: where I see a simpler or safer approach, I propose it with the trade-offs laid out.</li>
+      </ul>
+
       <div class="tags">
-        <span class="tag">WALLETS</span><span class="tag">RUBY ON RAILS</span><span class="tag">POSTGRESQL</span>
-        <span class="tag">WEBHOOKS</span><span class="tag">IDEMPOTENCY</span><span class="tag">AWS</span>
+        <span class="tag">RUBY ON RAILS</span><span class="tag">REACT</span><span class="tag">POSTGRESQL</span>
+        <span class="tag">PAYMENTS</span><span class="tag">WALLETS</span><span class="tag">AUTHORIZATION</span>
+        <span class="tag">IDEMPOTENCY</span><span class="tag">AWS</span>
       </div>
     </article>
 
@@ -77,25 +102,32 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer
       <div class="head">
         <div>
           <div class="t">Software Engineer</div>
-          <div class="co">JISR</div>
+          <div class="co">JISR · REMOTE</div>
         </div>
         <time>JAN 2021 – DEC 2025</time>
       </div>
       <ul>
-        <li>Built configuration-driven trial management system for subscription billing</li>
-        <li>Designed and shipped the subscription cancellation and retention funnel end to end</li>
-        <li>Engineered bank-transfer payment rails with per-organization Virtual IBAN provisioning across two banking providers with idempotent issuance and graduated retry</li>
-        <li>Designed event-sourced subscription audit log with jsonb snapshots, partial composite indexes, and async SQS writes</li>
-        <li>Implemented dunning pipeline for failed-payment recovery with automated offline-billing fallback and full state-transition history</li>
-        <li>Integrated Chargebee subscription billing with webhook processing and automated seat-count reconciliation</li>
-        <li>Built bidirectional HubSpot CRM sync across trial and paid lifecycle with pre-flight validation</li>
-        <li>Implemented Segment analytics pipeline delivered over SQS with daily and weekly reconciliation syncs</li>
-        <li>Migrated reports from synchronous to async processing via AWS SQS, eliminating timeout errors</li>
-        <li>Built automated invoice generation with NetSuite and ZATCA e-invoicing compliance</li>
+        <li>Built configuration-driven trial management system for subscription billing.</li>
+        <li>Designed and shipped the subscription cancellation and retention funnel end to end.</li>
+        <li>Engineered bank-transfer payment rails with per-organization Virtual IBAN provisioning across two banking providers with idempotent issuance and graduated retry.</li>
+        <li>Designed event-sourced subscription audit log with jsonb snapshots, partial composite indexes, and async SQS writes.</li>
+        <li>Implemented dunning pipeline for failed-payment recovery with automated offline-billing fallback and full state-transition history.</li>
+        <li>Integrated Chargebee subscription billing with webhook processing and automated seat-count reconciliation.</li>
+        <li>Built bidirectional HubSpot CRM sync across trial and paid lifecycle with pre-flight validation.</li>
+        <li>Implemented Segment analytics pipeline delivered over SQS with daily and weekly reconciliation syncs.</li>
+        <li>Migrated reports from synchronous to async processing via AWS SQS, eliminating timeout errors on larger accounts.</li>
+        <li>Built automated invoice generation with NetSuite and ZATCA e-invoicing compliance.</li>
+        <li>Migrated background workers from Sidekiq to AWS SQS with Shoryuken, so a job survives a worker crash and returns to the queue.</li>
+        <li>Audited index coverage and removed duplicate and unused indexes.</li>
+        <li>Built a file export framework for payroll, attendance, leave, GOSI, payslip, and employee reports: streaming to S3 with status tracking, error recovery, and email delivery.</li>
+        <li>Migrated the legacy role system to role-based access control; built authentication flows with token validation and expiry, password reset, and CSRF protection.</li>
+        <li>Built organization onboarding flow, employee invitations (AWS Lambda), employee lifecycle features, Mudad subscriptions, and push notifications with Firebase Cloud Messaging.</li>
+        <li>Documented API endpoints with Swagger; kept Rails and gem dependencies current.</li>
       </ul>
       <div class="tags">
         <span class="tag">RUBY ON RAILS</span><span class="tag">CHARGEBEE</span><span class="tag">AWS SQS</span>
-        <span class="tag">SEGMENT</span><span class="tag">HUBSPOT</span><span class="tag">REDIS</span><span class="tag">RSPEC</span>
+        <span class="tag">SHORYUKEN</span><span class="tag">SEGMENT</span><span class="tag">HUBSPOT</span>
+        <span class="tag">REDIS</span><span class="tag">RSPEC</span>
       </div>
     </article>
 
@@ -108,10 +140,10 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer
         <time>JUN 2018 – DEC 2020</time>
       </div>
       <ul>
-        <li>Designed and built robust backend logic for web applications</li>
-        <li>Ensured high code quality through comprehensive testing and systematic version control</li>
-        <li>Contributed to API development and deployment automation processes</li>
-        <li>Enhanced application performance by optimizing database queries and job processing</li>
+        <li>Built backend features for web and mobile applications on Ruby on Rails.</li>
+        <li>Integrated REST APIs with front-end and mobile clients, working directly with them on contract design.</li>
+        <li>Built backend features for REDF (Real Estate Development Fund): the beneficiary mobile app and its web dashboard.</li>
+        <li>Improved performance through query optimization and background job tuning; deployed on AWS with Capistrano.</li>
       </ul>
       <div class="tags">
         <span class="tag">RUBY ON RAILS</span><span class="tag">POSTGRESQL</span><span class="tag">REDIS</span>
@@ -125,7 +157,7 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer
     <div class="sec-head"><span class="eyebrow">OPEN SOURCE</span></div>
     <div class="oss">
       <div>
-        <h3>Fixed <code>where.associated</code> join type override in Rails core.</h3>
+        <h3>Fixed <code>where.associated</code> join type handling in Rails.</h3>
         <p>
           A bug in ActiveRecord silently overrode existing join types in complex queries.
           The fix preserves what you wrote (INNER JOIN vs LEFT OUTER JOIN) based on existing scope joins.
@@ -138,68 +170,118 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer
       </div>
       <a class="badge" href="https://github.com/rails/rails/pull/51078" target="_blank" rel="noopener">PR #51078 · MERGED FEB 2024</a>
     </div>
+    <div class="oss" style="margin-top:18px">
+      <div>
+        <h3>Itqan Engineering</h3>
+        <p>
+          Open-source toolkit of reusable AI engineering skills. Model-agnostic by design,
+          with CI enforcing structural validation on every contribution, single-command install,
+          and two published technical articles.
+        </p>
+      </div>
+      <a class="badge" href="https://github.com/saleh-alhaddad/itqan-engineering" target="_blank" rel="noopener">VIEW ON GITHUB</a>
+    </div>
+  </section>
+
+  <!-- AI-Native Development -->
+  <section id="ai-native">
+    <div class="sec-head"><span class="eyebrow">AI-NATIVE DEVELOPMENT</span></div>
+    <div class="oss">
+      <div>
+        <p>
+          Daily use of Claude Code and Cursor across implementation, debugging, test generation,
+          code review, and documentation. I use plan mode to agree the approach before any code
+          is written.
+        </p>
+        <ul>
+          <li>Claude Code for end-to-end engineering sessions: implementation, review, and release</li>
+          <li>Cursor for editor-integrated development with inline context</li>
+          <li>Itqan Engineering: a reusable skill suite I built and open-sourced for structured AI engineering workflows</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <!-- Skills -->
   <section id="skills">
-    <div class="sec-head"><span class="eyebrow">CORE SKILLS</span></div>
+    <div class="sec-head"><span class="eyebrow">SKILLS</span></div>
     <div class="grid">
       <div class="card">
-        <div class="t">Wallet, Payment &amp; Billing</div>
+        <div class="t">Core</div>
         <ul>
-          <li><strong>Wallet systems</strong>: balance operations, wallet inquiries, transfer sync</li>
-          <li><strong>Payment processing</strong>: order management, real-time reconciliation</li>
-          <li><strong>Fintech infrastructure</strong>: payment reliability patterns, idempotency guards</li>
-          <li><strong>Chargebee</strong>: subscription billing, retry logic, webhook processing</li>
-          <li><strong>Virtual IBAN</strong>: bank transfer payment rails</li>
-          <li><strong>Reconciliation</strong>: automated matching of internal vs provider records</li>
-          <li><strong>Webhook processing</strong>: signature verification, idempotent handlers</li>
-          <li><strong>Dunning</strong>: failed payment recovery pipelines</li>
-          <li><strong>HubSpot</strong>: bidirectional CRM sync</li>
-          <li><strong>NetSuite / ZATCA</strong>: e-invoicing regulatory compliance</li>
+          <li><strong>Ruby</strong>, <strong>Ruby on Rails</strong>, <strong>SQL</strong></li>
+          <li><strong>PostgreSQL</strong>, <strong>MySQL</strong>, <strong>Redis</strong></li>
+          <li><strong>Sidekiq</strong>, REST APIs</li>
         </ul>
       </div>
       <div class="card">
-        <div class="t">Languages &amp; Frameworks</div>
+        <div class="t">Payments</div>
         <ul>
-          <li><strong>Ruby</strong>: advanced proficiency, <span class="calc-years" data-career-start="{{ site.data.author.career_start }}">{% include experience-years.html %}</span>+ years in production</li>
-          <li><strong>Ruby on Rails</strong>: expert level, specializing in backend development</li>
-          <li><strong>RESTful APIs</strong>: design and implementation of scalable APIs</li>
-          <li><strong>MVC architecture</strong>: clean, maintainable application structure</li>
+          <li>Wallet hold / confirm / release / refund</li>
+          <li>Idempotency and double-payment prevention</li>
+          <li>Multi-provider payment flows, unknown-outcome handling</li>
+          <li>Retry and recovery, bank transfer rails, Virtual IBAN</li>
+          <li>SADAD bills, MOI fees, KYC, webhooks, reconciliation</li>
         </ul>
       </div>
       <div class="card">
-        <div class="t">Databases &amp; Performance</div>
+        <div class="t">Billing</div>
         <ul>
-          <li><strong>PostgreSQL</strong>: advanced optimization and tuning</li>
-          <li><strong>MySQL</strong>: production database management</li>
-          <li><strong>Redis</strong>: caching and session management</li>
-          <li><strong>Performance</strong>: query optimization and database tuning</li>
+          <li>Subscription billing, trials and add-ons</li>
+          <li>Retention offers, dunning, invoicing</li>
+          <li>ZATCA e-invoicing</li>
         </ul>
       </div>
       <div class="card">
-        <div class="t">Cloud &amp; Infrastructure</div>
+        <div class="t">Authorization &amp; Security</div>
         <ul>
-          <li><strong>AWS</strong>: EC2, S3, SQS, RDS deployment and management</li>
-          <li><strong>CI/CD</strong>: pipeline setup and deployment automation</li>
-          <li><strong>Docker</strong>: containerization and orchestration</li>
+          <li>RBAC / ABAC, entity-scoped access</li>
+          <li>Privilege-escalation prevention</li>
+          <li>Access-aware caching</li>
         </ul>
       </div>
       <div class="card">
-        <div class="t">Testing &amp; Quality</div>
+        <div class="t">Integrations</div>
         <ul>
-          <li><strong>RSpec</strong>: comprehensive test suite development</li>
-          <li><strong>TDD</strong>: quality-first development approach</li>
-          <li><strong>Code reviews</strong>: maintaining high code quality standards</li>
+          <li><strong>Chargebee</strong>, <strong>HubSpot</strong>, <strong>Segment</strong></li>
+          <li><strong>NetSuite</strong>, <strong>Mudad</strong></li>
+          <li>Firebase Cloud Messaging, Swagger / OpenAPI</li>
         </ul>
       </div>
       <div class="card">
-        <div class="t">Background Processing &amp; Tools</div>
+        <div class="t">Background Processing</div>
         <ul>
-          <li><strong>Sidekiq / Resque</strong>: background job processing</li>
-          <li><strong>Third-party APIs</strong>: integration and management</li>
-          <li><strong>Git, GitHub, GitLab</strong>: version control and collaboration</li>
-          <li><strong>Mentorship</strong>: code reviews, team collaboration, developer guidance</li>
+          <li>Sidekiq, AWS SQS with Shoryuken, Resque</li>
+          <li>Scheduled workers, re-runnable backfills</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="t">Front-end</div>
+        <ul>
+          <li><strong>React</strong>, <strong>TypeScript</strong>, JavaScript</li>
+          <li>Vitest</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="t">Testing &amp; Delivery</div>
+        <ul>
+          <li>RSpec, TDD, feature flags, staged rollouts</li>
+          <li>CI/CD, code review, ActiveAdmin</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="t">Cloud &amp; Operations</div>
+        <ul>
+          <li><strong>AWS</strong>: EC2, S3, SQS, RDS, Lambda, CloudWatch, SES</li>
+          <li>Docker, Kubernetes</li>
+          <li>Monitoring, logging, production debugging</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="t">AI Tooling</div>
+        <ul>
+          <li>Claude Code (daily driver)</li>
+          <li>Cursor</li>
         </ul>
       </div>
     </div>

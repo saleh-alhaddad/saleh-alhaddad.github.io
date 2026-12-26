@@ -5,9 +5,14 @@ github:
   icon: "fab fa-github"
 
 linkedin:
-  url: "https://www.linkedin.com/in/saleh-salem-alhaddad-9b7b2a149/"
-  username: "saleh-salem-alhaddad"
+  url: "https://www.linkedin.com/in/salehsalemalhaddad/"
+  username: "salehsalemalhaddad"
   icon: "fab fa-linkedin"
+
+x:
+  url: "https://x.com/salehalhaddad01"
+  username: "salehalhaddad01"
+  icon: "fab fa-x-twitter"
 
 medium:
   url: "https://salehsalem.medium.com"
@@ -23,8 +28,3 @@ hashnode:
   url: "https://salehalhaddad.hashnode.dev"
   username: "salehalhaddad"
   icon: "fas fa-rss"
-
-twitter:
-  url: "https://twitter.com/saleh_alhaddad01"
-  username: "saleh_alhaddad01"
-  icon: "fab fa-twitter"

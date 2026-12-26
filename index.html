@@ -2,7 +2,7 @@
 layout: modern
 # No `title` on purpose: the homepage <title> should be the site title alone
 # ("Saleh Alhaddad | Senior Backend Engineer"), not "Page - Site".
-description: Senior Backend Engineer specializing in Ruby on Rails, payment systems, and billing infrastructure. Rails core contributor.
+description: Senior Backend Engineer with 8 years in Ruby on Rails, payment systems, wallets, and billing infrastructure for B2B SaaS.
 ---
 
 <div class="wrap">
@@ -12,13 +12,20 @@ description: Senior Backend Engineer specializing in Ruby on Rails, payment syst
     <p class="hey rise" style="animation-delay:.06s">Hey, I'm <b>Saleh</b>.</p>
     <h1 class="rise" style="animation-delay:.12s">Building backend systems that stay correct when <em>real money moves</em>.</h1>
     <p class="sub rise" style="animation-delay:.2s">
-      Senior Backend Engineer: Ruby on Rails, payment infrastructure, subscription billing,
-      and the PostgreSQL performance work that keeps it all fast. Rails core contributor.
+      Senior Backend Engineer with 8 years in Ruby on Rails, working on the money path of a
+      B2B SaaS platform in Saudi Arabia: wallets, payment flows across multiple providers,
+      bank transfer rails, B2B payment permissions, subscription billing, and payment recovery.
+      This year the work has extended to the front end too, in React and TypeScript.
+    </p>
+    <p class="sub rise" style="animation-delay:.24s;margin-top:16px">
+      Most of the interesting problems are the ones that only show up when something goes wrong:
+      the bank outcome nobody can confirm, the retry that quietly pays twice, the balance that
+      two services disagree about. Designing for those cases is what makes the normal path trustworthy.
     </p>
     <div class="chips rise" style="animation-delay:.28s">
       <span class="chip">IDEMPOTENCY</span><span class="chip">RECONCILIATION</span>
       <span class="chip">WEBHOOKS</span><span class="chip">POSTGRESQL</span>
-      <span class="chip">RAILS CORE</span>
+      <span class="chip">REACT</span>
     </div>
     <div class="cta-row rise" style="animation-delay:.36s">
       <a class="btn primary" href="{{ '/contact/' | relative_url }}">Get in touch</a>
@@ -29,7 +36,7 @@ description: Senior Backend Engineer specializing in Ruby on Rails, payment syst
   <!-- Pass card -->
   <div class="passwrap">
     <p class="eyebrow" style="text-align:center">PASS CARD</p>
-    <span class="note n1">RAILS CORE CONTRIBUTOR</span>
+    <span class="note n1">RAILS CONTRIBUTOR</span>
     <span class="note n2">TECHNICAL WRITER</span>
     <span class="note n3">POSTGRESQL TUNER</span>
     <span class="note n4">MENTOR</span>
@@ -38,11 +45,11 @@ description: Senior Backend Engineer specializing in Ruby on Rails, payment syst
       <table>
         <tr><td class="k">NAME</td><td class="v">{{ site.data.author.name | upcase }}</td></tr>
         <tr><td class="k">ROLE</td><td class="v">SENIOR BACKEND ENGINEER</td></tr>
-        <tr><td class="k">STACK</td><td class="v">RAILS · POSTGRESQL · AWS</td></tr>
-        <tr><td class="k">DOMAIN</td><td class="v">PAYMENTS &amp; BILLING</td></tr>
+        <tr><td class="k">STACK</td><td class="v">RAILS · POSTGRESQL · AWS · REACT</td></tr>
+        <tr><td class="k">DOMAIN</td><td class="v">PAYMENTS &amp; WALLETS</td></tr>
         <tr><td class="k">EXPERIENCE</td><td class="v"><span class="calc-years" data-career-start="{{ site.data.author.career_start }}">{% include experience-years.html %}</span>+ YEARS</td></tr>
         <tr><td class="k">AVAILABILITY</td><td class="v">REMOTE | HYBRID | ON-SITE</td></tr>
-        <tr><td class="k">BASE</td><td class="v">HADRAMOUT, YEMEN · GMT+3</td></tr>
+        <tr><td class="k">BASE</td><td class="v">MUKALLA, YEMEN · GMT+3</td></tr>
       </table>
       <div class="code">SA·RAILS·PGSQL·SQS·CHARGEBEE</div>
     </div>
@@ -55,6 +62,16 @@ description: Senior Backend Engineer specializing in Ruby on Rails, payment syst
       <span class="eyebrow" style="letter-spacing:.14em">JISR · SUBSCRIPTION SAAS</span>
     </div>
     <div class="grid">
+      <div class="card">
+        <div class="t">Payroll Payment Hub</div>
+        <div class="d">Unified payroll payment flow across three providers (bank direct, Bwatech, Mudad): one order model, idempotent wallet operations, and a self-reconciling migration with no bank calls.</div>
+        <div class="tags"><span class="tag">PAYMENTS</span><span class="tag">WALLETS</span><span class="tag">IDEMPOTENCY</span></div>
+      </div>
+      <div class="card">
+        <div class="t">B2B Payment Center</div>
+        <div class="d">Permission model scoped by commercial registration and bank account: separate grants per payment type, entity-level authorization, privilege-escalation prevention, and access-aware caching.</div>
+        <div class="tags"><span class="tag">AUTHORIZATION</span><span class="tag">RBAC</span><span class="tag">REACT</span></div>
+      </div>
       <div class="card">
         <div class="t">Virtual IBAN &amp; Bank Transfer Rails</div>
         <div class="d">Per-organization account provisioning across two banking providers: idempotent issuance, graduated retries with backoff, async fallback.</div>
@@ -93,7 +110,7 @@ description: Senior Backend Engineer specializing in Ruby on Rails, payment syst
     <div class="sec-head"><span class="eyebrow">OPEN SOURCE</span></div>
     <div class="oss">
       <div>
-        <h3>Fixed <code>where.associated</code> in Rails core.</h3>
+        <h3>Fixed <code>where.associated</code> in Rails.</h3>
         <p>Join types in complex ActiveRecord queries now stay what you wrote: predictable SQL for every app on Rails.</p>
       </div>
       <a class="badge" href="https://github.com/rails/rails/pull/51078" target="_blank" rel="noopener">PR #51078 · MERGED</a>
