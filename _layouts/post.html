@@ -1,0 +1,11 @@
+---
+layout: modern
+---
+<div class="wrap">
+  <article class="post-body">
+    <p class="eyebrow">{{ page.categories | first | upcase }} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%b %Y" | upcase }}</time></p>
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+    <p class="post-back"><a href="{{ '/articles' | relative_url }}">All articles</a></p>
+  </article>
+</div>
