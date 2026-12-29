@@ -1,0 +1,107 @@
+# Text for the story page (/story/). One entry per scene, in scroll order.
+# Scene timing lives in story.html; the order here must match it.
+# [YEARS] is replaced with years of experience, computed from author.yml.
+
+ar:
+  work_label: "خبرتي"
+  switch_label: "English"
+  hint_touch: "اسحب لفوق أو اضغط هنا"
+  hint_mouse: "انزل بالماوس أو اضغط هنا"
+  next_label: "المشهد التالي"
+  notices:
+    - "تم سداد الإيجار"
+    - "وصلك مبلغ من عميل"
+    - "رجع لك المبلغ"
+  notice_time: "الآن"
+  buttons:
+    - "راسلني"
+    - "خبرتي"
+    - "GitHub"
+    - "LinkedIn"
+  scenes:
+    - id: intro
+      title: "أنا صالح،<br>من حضرموت.<small>(بالتحديد من دوعن - الخريبة)</small>"
+      text: "مهندس برمجيات بخبرة أكثر من [YEARS] سنوات. آخذ الفكرة أو المشكلة وأحولها إلى نظام يشتغل، من التطبيقات والمنصات إلى الدفع والتكنولوجيا المالية."
+    - id: people
+      title: "وهنا، كل مبلغ<br>وراه أحد ينتظره."
+      text: "تاجر باع وينتظر فلوسه، ومستأجر دفع وينتظر التأكيد."
+    - id: lights
+      title: "كل ضوء نوّر،<br>مشكلة مالية وانحلت."
+    - id: except
+      title: "باقي شباك واحد."
+    - id: no_answer
+      title: "رد البنك<br>ما وصل."
+      text: "والمبلغ؟ وصل ولا لا؟"
+    - id: not_failed
+      title: "ما أستعجل<br>وأقول الدفع فشل."
+      text: "يمكن المبلغ وصل. ولو أعدت الدفع، يمكن ينخصم مرتين."
+    - id: ask_first
+      title: "أسأل البنك أول،<br>وبعدها أقرر."
+      text: "وكل خطوة مسجلة، عشان ما أخمّن."
+    - id: arrived
+      title: "وصل."
+      text: "مرة وحدة."
+    - id: y2018
+      title: "وش يصير بعد<br>ما تضغط الزر؟<small><bdi dir=\"ltr\">2018 – 2020</bdi></small>"
+      text: "هذا كان شغلي في ClickApps، على تطبيقات منها تطبيق صندوق التنمية العقارية."
+    - id: y2021
+      title: "جسر،<br>حكاية عايشتها."
+      text: "منصة سعودية كبرت قدام عيني، وعشت مع فريقها كل نقطة تحول."
+    - id: y2024
+      title: "وحل كتبته،<br>صار للجميع."
+      text: "انضاف إلى Rails، أداة مفتوحة المصدر تنبني عليها مواقع حول العالم.<br><a href=\"https://github.com/rails/rails/pull/51078\">شوف الإصلاح</a>"
+    - id: end
+      title: "صالح الحداد"
+      text: "Senior Backend Engineer في أنظمة الدفع والتكنولوجيا المالية.<br>عندك فكرة أو مشكلة محيرتك؟ راسلني."
+
+en:
+  work_label: "My work"
+  switch_label: "العربية"
+  hint_touch: "Swipe up or tap here"
+  hint_mouse: "Scroll down or click here"
+  next_label: "Next scene"
+  notices:
+    - "Rent paid"
+    - "Payment received from a customer"
+    - "Refund completed"
+  notice_time: "just now"
+  buttons:
+    - "Email me"
+    - "My work"
+    - "GitHub"
+    - "LinkedIn"
+  scenes:
+    - id: intro
+      title: "I’m Saleh.<br>From Hadhramaut.<small>(Al-Khuraybah in Doan, to be exact)</small>"
+      text: "Software engineer for more than [YEARS] years. I turn ideas and problems into working systems, from apps and platforms to payments and fintech."
+    - id: people
+      title: "Here, someone is waiting on every payment."
+      text: "A shop owner waiting to be paid. A tenant waiting for confirmation."
+    - id: lights
+      title: "Every light is<br>a money problem solved."
+    - id: except
+      title: "One window is still dark."
+    - id: no_answer
+      title: "The bank’s reply<br>didn’t arrive."
+      text: "Did the money?"
+    - id: not_failed
+      title: "I don’t rush<br>to call it failed."
+      text: "The money may have arrived. Paying again could charge them twice."
+    - id: ask_first
+      title: "I ask the bank first.<br>Then I decide."
+      text: "Every step is on record, so I don’t guess."
+    - id: arrived
+      title: "It arrived."
+      text: "Once."
+    - id: y2018
+      title: "What happens after you tap the button?<small>2018 – 2020</small>"
+      text: "That was my work at ClickApps, on apps including the Real Estate Development Fund’s."
+    - id: y2021
+      title: "Jisr, a story<br>I’ve lived."
+      text: "I lived every turning point with the team at this Saudi HR platform."
+    - id: y2024
+      title: "A fix I wrote,<br>now there for everyone."
+      text: "It was merged into Rails, the open-source framework behind websites around the world.<br><a href=\"https://github.com/rails/rails/pull/51078\">See the fix</a>"
+    - id: end
+      title: "Saleh Alhaddad"
+      text: "Senior Backend Engineer, payments and fintech.<br>Got an idea or a tricky problem? Write to me."
