@@ -29,6 +29,13 @@ ar:
     - ["ClickApps", "الصندوق العقاري"]
     - ["جسر", "منصة سعودية"]
     - ["Rails", "مفتوح المصدر"]
+  tap:
+    button: "ادفع مرة ثانية"
+    first: "طلب الدفع: انرسل للبنك"
+    line: "ضغطة [N]: نفس الطلب، ما انرسل مرة ثانية"
+    count: "ضغطاتك [N] · اللي راح للبنك 1"
+    once: "ضغطت [N]، وانخصم مرة وحدة."
+    times: ["مرة", "مرتين", "[N] مرات", "[N] مرة"]
   buttons:
     - "راسلني"
     - "خبرتي"
@@ -101,6 +108,13 @@ en:
     - ["ClickApps", "Housing fund app"]
     - ["Jisr", "Saudi platform"]
     - ["Rails", "Open source"]
+  tap:
+    button: "Pay again"
+    first: "Payment request: sent to the bank"
+    line: "Press [N]: same request, not sent again"
+    count: "Your presses [N] · Sent to the bank 1"
+    once: "You pressed [N]. Charged once."
+    times: ["once", "twice", "[N] times", "[N] times"]
   buttons:
     - "Email me"
     - "My work"
