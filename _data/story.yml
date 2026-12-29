@@ -17,7 +17,18 @@ ar:
   question_to: "سؤال للبنك"
   answer: "نعم، وصل"
   answer_from: "رد البنك"
-  invoice: ["فاتورة", "اشتراك جديد", "الضريبة 15%", "المجموع"]
+  invoice: ["فاتورة", "5 موظفين × 20", "الضريبة 15%", "المجموع", "6 موظفين × 20"]
+  ways: ["بطاقة", "محفظة", "تحويل", "سداد"]
+  roof:
+    - ["5 موظفين", "115 مدفوعة"]
+    - ["6 موظفين", "الفاتورة 138"]
+    - ["انرفض الدفع", "نجرب بكرة"]
+    - ["انرفض الدفع", "نجرب بعد يومين"]
+    - ["مدفوعة", "الآن"]
+    - ["مدفوعة من قبل", "ما انخصم شي ثاني"]
+    - ["ClickApps", "الصندوق العقاري"]
+    - ["جسر", "منصة سعودية"]
+    - ["Rails", "مفتوح المصدر"]
   buttons:
     - "راسلني"
     - "خبرتي"
@@ -34,7 +45,7 @@ ar:
       title: "كل ضوء نوّر،<br>مشكلة مالية وانحلت."
     - id: no_answer
       title: "باقي شباك واحد."
-      text: "رد البنك ما وصل. والمبلغ؟ وصل ولا لا؟"
+      text: "دفع اشتراك فريقه، والبنك ما رد. انخصم ولا لا؟"
     - id: not_failed
       title: "ما أستعجل<br>وأقول الدفع فشل."
       text: "يمكن المبلغ وصل. ولو أعدت الدفع، يمكن ينخصم مرتين."
@@ -45,17 +56,20 @@ ar:
       title: "وصل."
       text: "مرة وحدة."
     - id: invoice
-      title: "والفاتورة<br>تطلع لحالها."
+      title: "وفاتورة الشهر الجاي<br>تطلع لحالها."
       text: "بالضريبة والمجموع، وما أحد يكتبها بيده."
-    - id: y2018
-      title: "وش يصير بعد<br>ما تضغط الزر؟<small><bdi dir=\"ltr\">2018 – 2020</bdi></small>"
-      text: "هذا كان شغلي في ClickApps، على تطبيقات منها تطبيق صندوق التنمية العقارية."
-    - id: y2021
-      title: "جسر،<br>حكاية عايشتها."
-      text: "منصة سعودية كبرت قدام عيني، وعشت مع فريقها كل نقطة تحول."
-    - id: y2024
-      title: "وحل كتبته،<br>صار للجميع."
-      text: "انضاف إلى Rails، أداة مفتوحة المصدر تنبني عليها مواقع حول العالم.<br><a href=\"https://github.com/rails/rails/pull/51078\">شوف الإصلاح</a>"
+    - id: team
+      title: "زاد موظف؟<br>ينحسب لحاله."
+      text: "صاروا 6 بدل 5، والفاتورة الجديدة على عددهم."
+    - id: declined
+      title: "البنك رفض؟<br>نجرب بعدين."
+      text: "ما انخصم شي، وكل مرة ننتظر أكثر."
+    - id: ways
+      title: "أو ادفع<br>بطريقة ثانية."
+      text: "محفظة، أو تحويل، أو سداد. ولو ضغطت مرتين، ينخصم مرة وحدة."
+    - id: work
+      title: "ثلاثة شبابيك<br>من شغلي."
+      text: "تطبيق صندوق التنمية العقارية في ClickApps، ومنصة جسر، وحل كتبته وانضاف إلى Rails.<br><a href=\"https://github.com/rails/rails/pull/51078\">شوف الحل</a>"
     - id: end
       title: "صالح الحداد"
       text: "Senior Backend Engineer في أنظمة الدفع والتكنولوجيا المالية.<br>عندك فكرة أو مشكلة محيرتك؟ راسلني."
@@ -75,7 +89,18 @@ en:
   question_to: "Question for the bank"
   answer: "Yes, it arrived"
   answer_from: "The bank’s reply"
-  invoice: ["Invoice", "New subscription", "VAT 15%", "Total"]
+  invoice: ["Invoice", "5 people × 20", "VAT 15%", "Total", "6 people × 20"]
+  ways: ["Card", "Wallet", "Transfer", "SADAD"]
+  roof:
+    - ["5 people", "115 paid"]
+    - ["6 people", "Invoice 138"]
+    - ["Payment declined", "We try tomorrow"]
+    - ["Payment declined", "We try in two days"]
+    - ["Paid", "Now"]
+    - ["Already paid", "Not charged again"]
+    - ["ClickApps", "Housing fund app"]
+    - ["Jisr", "Saudi platform"]
+    - ["Rails", "Open source"]
   buttons:
     - "Email me"
     - "My work"
@@ -92,7 +117,7 @@ en:
       title: "Every light is<br>a money problem solved."
     - id: no_answer
       title: "One window is still dark."
-      text: "The bank’s reply didn’t arrive. Did the money?"
+      text: "He paid for his team’s subscription, but the bank hasn’t replied. Was he charged?"
     - id: not_failed
       title: "I don’t rush<br>to call it failed."
       text: "The money may have arrived. Paying again could mean paying twice."
@@ -103,17 +128,20 @@ en:
       title: "It arrived."
       text: "Once."
     - id: invoice
-      title: "The invoice<br>writes itself."
+      title: "Next month’s invoice<br>goes out by itself."
       text: "VAT included. Nobody types it up."
-    - id: y2018
-      title: "What happens after you tap the button?<small>2018 – 2020</small>"
-      text: "That was my work at ClickApps, on apps including the Real Estate Development Fund’s."
-    - id: y2021
-      title: "Jisr, a story<br>I’ve lived."
-      text: "I lived every turning point with the team at this Saudi HR platform."
-    - id: y2024
-      title: "A fix I wrote,<br>now there for everyone."
-      text: "It was merged into Rails, the open-source framework behind websites around the world.<br><a href=\"https://github.com/rails/rails/pull/51078\">See the fix</a>"
+    - id: team
+      title: "One more person?<br>Already counted."
+      text: "Six now, not five, and the new invoice matches."
+    - id: declined
+      title: "Bank said no?<br>We try again later."
+      text: "Nothing was charged, and each wait is longer."
+    - id: ways
+      title: "Or pay<br>another way."
+      text: "Wallet, transfer or SADAD. Press twice, charged once."
+    - id: work
+      title: "Three windows<br>from my work."
+      text: "The housing fund’s app at ClickApps, the Jisr platform, and a fix I wrote, now part of Rails.<br><a href=\"https://github.com/rails/rails/pull/51078\">See the fix</a>"
     - id: end
       title: "Saleh Alhaddad"
       text: "Senior Backend Engineer, payments and fintech.<br>Got an idea or a tricky problem? Write to me."
