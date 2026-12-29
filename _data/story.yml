@@ -21,7 +21,7 @@ ar:
   ways: ["بطاقة", "محفظة", "تحويل", "سداد"]
   roof:
     - ["5 موظفين", "115 مدفوعة"]
-    - ["6 موظفين", "الفاتورة 138"]
+    - ["6 موظفين", "الفاتورة القادمة 138"]
     - ["انرفض الدفع", "بانجرب بكرة"]
     - ["انرفض الدفع", "بانجرب بعد يومين"]
     - ["مدفوعة", "الآن"]
@@ -56,11 +56,11 @@ ar:
       title: "وصل."
       text: "مرة وحدة."
     - id: invoice
-      title: "وفاتورة الشهر الجاي<br>باتطلع وحدها."
-      text: "بالضريبة والمجموع، وماحد يكتبها بيده."
+      title: "وفاتورة التجديد<br>باتطلع وحدها."
+      text: "كل شهر، بالضريبة والمجموع، وماحد يكتبها بيده."
     - id: team
       title: "زاد موظف؟<br>ينحسب وحده."
-      text: "كانوا 5 وصاروا 6، والفاتورة الجديدة على عددهم."
+      text: "كانوا 5 وصاروا 6، والفاتورة القادمة باتحسب الجديد."
     - id: declined
       title: "البنك رفض؟<br>بانجرب بعدين."
       text: "ماشي انخصم، وكل مرة بانصبر أكثر."
@@ -93,7 +93,7 @@ en:
   ways: ["Card", "Wallet", "Transfer", "SADAD"]
   roof:
     - ["5 people", "115 paid"]
-    - ["6 people", "Invoice 138"]
+    - ["6 people", "Next invoice 138"]
     - ["Payment declined", "We try tomorrow"]
     - ["Payment declined", "We try in two days"]
     - ["Paid", "Now"]
@@ -128,11 +128,11 @@ en:
       title: "It arrived."
       text: "Once."
     - id: invoice
-      title: "Next month’s invoice<br>goes out by itself."
-      text: "VAT included. Nobody types it up."
+      title: "The renewal invoice<br>goes out by itself."
+      text: "Every month, VAT included. Nobody types it up."
     - id: team
       title: "One more person?<br>Already counted."
-      text: "Six now, not five, and the new invoice matches."
+      text: "Five became six, and the next invoice counts the new one."
     - id: declined
       title: "Bank said no?<br>We try again later."
       text: "Nothing was charged, and each wait is longer."
