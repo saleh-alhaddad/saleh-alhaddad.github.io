@@ -17,6 +17,7 @@ ar:
   question_to: "سؤال للبنك"
   answer: "نعم، وصل"
   answer_from: "رد البنك"
+  invoice: ["فاتورة", "اشتراك جديد", "الضريبة 15%", "المجموع"]
   buttons:
     - "راسلني"
     - "خبرتي"
@@ -43,6 +44,9 @@ ar:
     - id: arrived
       title: "وصل."
       text: "مرة وحدة."
+    - id: invoice
+      title: "والفاتورة<br>تطلع لحالها."
+      text: "بالضريبة والمجموع، وما أحد يكتبها بيده."
     - id: y2018
       title: "وش يصير بعد<br>ما تضغط الزر؟<small><bdi dir=\"ltr\">2018 – 2020</bdi></small>"
       text: "هذا كان شغلي في ClickApps، على تطبيقات منها تطبيق صندوق التنمية العقارية."
@@ -71,6 +75,7 @@ en:
   question_to: "Question for the bank"
   answer: "Yes, it arrived"
   answer_from: "The bank’s reply"
+  invoice: ["Invoice", "New subscription", "VAT 15%", "Total"]
   buttons:
     - "Email me"
     - "My work"
@@ -97,6 +102,9 @@ en:
     - id: arrived
       title: "It arrived."
       text: "Once."
+    - id: invoice
+      title: "The invoice<br>writes itself."
+      text: "VAT included. Nobody types it up."
     - id: y2018
       title: "What happens after you tap the button?<small>2018 – 2020</small>"
       text: "That was my work at ClickApps, on apps including the Real Estate Development Fund’s."
