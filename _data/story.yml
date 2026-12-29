@@ -13,6 +13,10 @@ ar:
     - "وصلك مبلغ من عميل"
     - "رجع لك المبلغ"
   notice_time: "الآن"
+  question: "وصل المبلغ؟"
+  question_to: "سؤال للبنك"
+  answer: "نعم، وصل"
+  answer_from: "رد البنك"
   buttons:
     - "راسلني"
     - "خبرتي"
@@ -27,11 +31,9 @@ ar:
       text: "تاجر باع وينتظر فلوسه، ومستأجر دفع وينتظر التأكيد."
     - id: lights
       title: "كل ضوء نوّر،<br>مشكلة مالية وانحلت."
-    - id: except
-      title: "باقي شباك واحد."
     - id: no_answer
-      title: "رد البنك<br>ما وصل."
-      text: "والمبلغ؟ وصل ولا لا؟"
+      title: "باقي شباك واحد."
+      text: "رد البنك ما وصل. والمبلغ؟ وصل ولا لا؟"
     - id: not_failed
       title: "ما أستعجل<br>وأقول الدفع فشل."
       text: "يمكن المبلغ وصل. ولو أعدت الدفع، يمكن ينخصم مرتين."
@@ -65,6 +67,10 @@ en:
     - "Payment received from a customer"
     - "Refund completed"
   notice_time: "just now"
+  question: "Did it arrive?"
+  question_to: "Question for the bank"
+  answer: "Yes, it arrived"
+  answer_from: "The bank’s reply"
   buttons:
     - "Email me"
     - "My work"
@@ -79,14 +85,12 @@ en:
       text: "A shop owner waiting to be paid. A tenant waiting for confirmation."
     - id: lights
       title: "Every light is<br>a money problem solved."
-    - id: except
-      title: "One window is still dark."
     - id: no_answer
-      title: "The bank’s reply<br>didn’t arrive."
-      text: "Did the money?"
+      title: "One window is still dark."
+      text: "The bank’s reply didn’t arrive. Did the money?"
     - id: not_failed
       title: "I don’t rush<br>to call it failed."
-      text: "The money may have arrived. Paying again could charge them twice."
+      text: "The money may have arrived. Paying again could mean paying twice."
     - id: ask_first
       title: "I ask the bank first.<br>Then I decide."
       text: "Every step is on record, so I don’t guess."
