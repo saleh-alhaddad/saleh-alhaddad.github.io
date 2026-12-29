@@ -65,11 +65,10 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer, Payment Systems
 
       <p class="eyebrow" style="margin-top:22px;margin-bottom:10px">PAYROLL PAYMENT HUB</p>
       <ul>
-        <li>Designed the backend of a unified payroll payment flow across three payment providers (bank direct, Bwatech, Mudad), replacing provider-specific flows with one order model, one status writer, and one sync contract between two Rails services.</li>
+        <li>Designed the backend of a unified payroll payment flow across several payment providers, replacing provider-specific flows with one order model, one status writer, and one sync contract between two Rails services.</li>
         <li>Made the wallet operations (hold, confirm, release, refund) idempotent, so a repeated request cannot move money twice.</li>
         <li>Set the rule that an unknown bank outcome is never marked as failed, and that a cancellation is confirmed with the bank before any local change.</li>
         <li>Designed and built the migration of the bank-direct flow onto the unified order tables, including a backfill of historical orders and salary payments that is re-runnable and self-reconciling, makes no bank calls, and moves no wallet money.</li>
-        <li>Investigated production payment data to find real defects (duplicate payment attempts, false "failed" statuses, returned salaries never reflected) and turned each one into a design rule with a fix.</li>
         <li>Reviewed pull requests across the backend, the wallet service, and the front end, and aligned Payroll, Product, and Design on status rules, retry, cancellation, and pay-date eligibility.</li>
       </ul>
 
@@ -79,7 +78,6 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer, Payment Systems
         <li>Built a central authorization layer so every endpoint checks access against the order's actual registration and funding account, including OTP issuance and KYC / bank-account activation.</li>
         <li>Blocked privilege escalation in the role editor: a user can only grant access they already hold on the same registration or account.</li>
         <li>Made dashboard totals respect access, with cache keys that vary by the user's access scope.</li>
-        <li>Wrote read-only production queries showing which affected users were actively making payments; Product used the result to plan the migration.</li>
         <li>Rolled out behind release flags per payment type, with a staged plan in which admins keep access automatically.</li>
         <li>Added request, service, and validator specs and tested end to end on preview environments.</li>
       </ul>
@@ -87,7 +85,6 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer, Payment Systems
       <p class="eyebrow" style="margin-top:22px;margin-bottom:10px">ACROSS THE TEAM</p>
       <ul>
         <li>Build the front-end side of the features I ship, in React and TypeScript, so the API and the interface that consumes it are designed together.</li>
-        <li>Stand in for the technical lead when he is away: run the team's meetings, go through release readiness with the team, and review the team's work for what is missing or could be done a better way.</li>
         <li>Bring my own judgment to the design: where I see a simpler or safer approach, I propose it with the trade-offs laid out.</li>
       </ul>
 
@@ -121,7 +118,7 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer, Payment Systems
         <li>Audited index coverage and removed duplicate and unused indexes.</li>
         <li>Built a file export framework for payroll, attendance, leave, GOSI, payslip, and employee reports: streaming to S3 with status tracking, error recovery, and email delivery.</li>
         <li>Migrated the legacy role system to role-based access control; built authentication flows with token validation and expiry, password reset, and CSRF protection.</li>
-        <li>Built organization onboarding flow, employee invitations (AWS Lambda), employee lifecycle features, Mudad subscriptions, and push notifications with Firebase Cloud Messaging.</li>
+        <li>Built organization onboarding flow, employee invitations (AWS Lambda), employee lifecycle features, payroll provider subscriptions, and push notifications with Firebase Cloud Messaging.</li>
         <li>Documented API endpoints with Swagger; kept Rails and gem dependencies current.</li>
       </ul>
       <div class="tags">
@@ -244,7 +241,7 @@ og_title: About Saleh Alhaddad | Senior Backend Engineer, Payment Systems
         <div class="t">Integrations</div>
         <ul>
           <li><strong>Chargebee</strong>, <strong>HubSpot</strong>, <strong>Segment</strong></li>
-          <li><strong>NetSuite</strong>, <strong>Mudad</strong></li>
+          <li><strong>NetSuite</strong>, payment providers</li>
           <li>Firebase Cloud Messaging, Swagger / OpenAPI</li>
         </ul>
       </div>
